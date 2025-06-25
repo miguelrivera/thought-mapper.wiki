@@ -1,10 +1,6 @@
-# Thought Mapper Wiki
-
 ## 🚀 Welcome
 
 This wiki documents the architecture, design decisions, usage, and operational details of the Thought Mapper project.
-
----
 
 ## 📚 Contents
 
