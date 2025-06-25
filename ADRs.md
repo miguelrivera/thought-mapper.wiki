@@ -1,7 +1,6 @@
-# Architecture design records
+## Architecture design records
 
-## History
-
+### History
 |    | Date       | Title      | Description                                             |
 |:--:|------------|------------|---------------------------------------------------------|
 | 001| 2025-06-25 | [Identity](ADR-001-Identity) | JWTs etc
