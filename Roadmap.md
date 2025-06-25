@@ -1,5 +1,3 @@
-## Project Roadmap
-
 This document tracks major phases and milestones.
 
 ### Phases
