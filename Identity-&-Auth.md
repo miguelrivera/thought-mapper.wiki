@@ -4,6 +4,8 @@
 - **User management:** ASP.NET Core Identity, EF Core
 - **SPA login:** OIDC (PKCE), JWT access tokens, secure session handling
 
+Please read the [Authorization & delegation model](./ThoughtMapper-Authorization-&-Delegation-Model) docs a deeper understanding of the Authz 
+
 ## Setup
 
 - See [Backend Guide](./Backend-Guide) for DB and migration details.
